@@ -3,3 +3,4 @@
 * https://github.com/python/cpython/issues/90927 Implement asyncio.timeout() context manager
 * https://github.com/Fuyukai/pg-purepy AnyIO-compatible driver for PostgreSQL
 * https://github.com/python-trio/trio/blob/39d01b268b1f354aa0f2290cdddd88fa8c6f6b73/trio/_util.py#L19-L65 How to SIGINT main process, cross-platform
+* https://github.com/ronf/asyncssh/issues/208 Discussion about anyio support for asyncssh
